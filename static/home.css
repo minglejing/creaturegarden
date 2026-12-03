@@ -9,6 +9,11 @@
     align-items: center; 
 }
 
+h2{
+    font-size:0.85rem;
+    font-weight: 300;
+}
+
 span{
     flex:none;
     
