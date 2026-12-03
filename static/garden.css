@@ -57,7 +57,7 @@ img:hover {
   margin-bottom: 5px;
   text-shadow: 
       0 0 0.5px #eae2cc,
-      0 0 2px #eae2cc;
+      0 0 2.25px #eae2cc;
 }
 
 @media (max-width: 800px) {
