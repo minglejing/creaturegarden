@@ -21,7 +21,7 @@ span{
 span img{width:50%;}      
     
       .prev{ flex:0.1;
-        cursor: pointer;
+        cursor: url(../image/cursor.png), auto;
         font-size: 2rem;
         position:relative;
 
@@ -50,6 +50,7 @@ span img{width:50%;}
     a {
       text-decoration: none;
       color: inherit;
+      cursor: url(../image/cursor.png), auto;
     }
 
 @media (max-width:800px){
