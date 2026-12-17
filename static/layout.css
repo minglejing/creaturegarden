@@ -52,6 +52,8 @@ body {
 .footer-about{
     font-family:'Arial Narrow';
     color: #999999;
+    padding-top:10px;
+    padding-bottom:10px;
 }
 
 
