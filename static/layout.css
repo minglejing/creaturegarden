@@ -37,14 +37,16 @@ body {
     position: fixed;
     left: 50%;
     transform: translateX(-50%);
-    padding-bottom: 2%;
     bottom: 5px;
-
+    padding-top:10px;
+    padding-bottom:10px;
 }
 
 .footer-content {
     font-family: 'Arial Narrow';
     color:#464599;
+    padding-top:10px;
+    padding-bottom:10px;
 }
 
 .footer-about{
