@@ -45,10 +45,6 @@ img {
   height: 100%;
 }
 
-img:hover {
-  filter: none;
-}
-
 .text {
   padding: 40px 75px 40px 75px;
   justify-content: space-between;
