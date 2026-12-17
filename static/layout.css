@@ -83,6 +83,14 @@ html {
         color:#427856;
     }
 
+.text-pink {
+        color:#f3776c;
+    }
+
+.text-yellow {
+        color:#faa945;
+    }
+
 a {
       text-decoration: none;
       color: inherit;
