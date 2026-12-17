@@ -38,22 +38,17 @@ body {
     left: 50%;
     transform: translateX(-50%);
     bottom: 5px;
-    padding-top:10px;
-    padding-bottom:10px;
 }
 
 .footer-content {
     font-family: 'Arial Narrow';
     color:#464599;
-    padding-top:10px;
-    padding-bottom:10px;
 }
 
 .footer-about{
     font-family:'Arial Narrow';
     color: #999999;
-    padding-top:10px;
-    padding-bottom:10px;
+    margin-left: 20px;
 }
 
 
@@ -62,7 +57,7 @@ html {
     -webkit-tap-highlight-color:rgba(0, 0, 0, 0);
   }
 
-   .text {
+.text {
         position: absolute;
         font-size: 1.18rem;
         width: 68%;
@@ -76,9 +71,29 @@ html {
         justify-self: center;
     }
 
+.text-blue {
+        color:#5062ad;
+    }
+
+.text-red {
+        color:#f26735;
+    }
+
+.text-green {
+        color:#427856;
+    }
+
 a {
       text-decoration: none;
       color: inherit;
       cursor: url(../image/cursor_a.png), auto;
+      position: relative;
+      display: inline-block;
  }
     
+
+ a::after {
+      content: '';
+      position: absolute;
+      inset: -20px;
+ }
